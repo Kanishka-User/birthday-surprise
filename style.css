@@ -1,0 +1,133 @@
+body{
+    margin:0;
+    padding:0;
+    background:#ff8fcf;
+    font-family:'Baloo 2', cursive;
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    position:absolute;
+    width:100%;
+    height:100vh;
+    padding:20px;
+    box-sizing:border-box;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.active{
+    display:flex;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+.main-title{
+    font-size:clamp(28px,5vw,48px);
+    color:white;
+}
+
+.sub{
+    font-size:clamp(16px,3vw,24px);
+    color:white;
+    margin-bottom:20px;
+}
+
+.slide-message{
+    font-size:clamp(18px,3.5vw,30px);
+    color:white;
+    margin-bottom:20px;
+}
+
+.slide-img{
+    width:80%;
+    max-width:400px;
+    height:auto;
+    border-radius:25px;
+    box-shadow:0 15px 50px rgba(255,0,120,0.4);
+    animation:zoom 15s linear;
+}
+
+@keyframes zoom{
+    from{transform:scale(1);}
+    to{transform:scale(1.08);}
+}
+
+.note-page p{
+    font-size:clamp(18px,3.5vw,34px);
+    color:white;
+    max-width:90%;
+    line-height:1.6;
+}
+
+button{
+    padding:clamp(10px,2vw,16px) clamp(20px,5vw,40px);
+    font-size:clamp(14px,2.5vw,20px);
+    border:none;
+    border-radius:40px;
+    background:#ff4da6;
+    color:white;
+    cursor:pointer;
+    margin-top:30px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Floating Hearts */
+.heart-container{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    width:clamp(30px,4vw,50px);
+    height:clamp(30px,4vw,50px);
+    background:rgba(255,105,180,0.35);
+    transform:rotate(45deg);
+    animation:floatUp 7s linear forwards;
+}
+
+.heart::before,
+.heart::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(255,105,180,0.35);
+    border-radius:50%;
+}
+
+.heart::before{top:-50%;}
+.heart::after{left:-50%;}
+
+@keyframes floatUp{
+    0%{transform:translateY(0) rotate(45deg);opacity:1;}
+    100%{transform:translateY(-100vh) rotate(45deg) scale(1.6);opacity:0;}
+}
+
+.love-page{
+    background:#ff5ca8;
+}
+
+.love-text{
+    font-size:clamp(32px,8vw,70px);
+    color:white;
+    animation:pulse 1s infinite alternate;
+}
+
+@keyframes pulse{
+    from{transform:scale(1);}
+    to{transform:scale(1.1);}
+}

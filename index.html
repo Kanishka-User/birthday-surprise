@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bubbly Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgmusic" src="media/bgmusic.mp3" loop preload="auto"></audio>
+
+<div class="heart-container"></div>
+
+<!-- 🎉 START PAGE -->
+<div id="page1" class="page active">
+    <h1 class="main-title">🎉 Happy Birthday Uttara 💖</h1>
+    <p class="sub">Tap below to begin something magical 💕</p>
+    <button onclick="startExperience()">Tap To Begin 💌</button>
+</div>
+
+<!-- 💞 SLIDE 1 -->
+<div id="slide1" class="page slide-page">
+    <h2 class="slide-message">Every moment with you feels magical ✨💗</h2>
+    <img id="img1" class="slide-img">
+    <audio id="audio1"></audio>
+</div>
+
+<!-- 💞 SLIDE 2 -->
+<div id="slide2" class="page slide-page">
+    <h2 class="slide-message">You are my forever and always 💞🥰</h2>
+    <img id="img2" class="slide-img">
+    <audio id="audio2"></audio>
+</div>
+
+<!-- 💞 SLIDE 3 -->
+<div id="slide3" class="page slide-page">
+    <h2 class="slide-message">With you, life is complete 💕🌸</h2>
+    <img id="img3" class="slide-img">
+    <audio id="audio3"></audio>
+</div>
+
+<!-- 💌 NOTE 1 -->
+<div id="note1" class="page note-page">
+    <p id="text1"></p>
+    <button id="btn1" class="hidden" onclick="goToNote2()">Continue 💕</button>
+</div>
+
+<!-- 💌 NOTE 2 -->
+<div id="note2" class="page note-page">
+    <p id="text2"></p>
+    <button id="btn2" class="hidden" onclick="goToFinal()">One Last Thing 💓</button>
+</div>
+
+<!-- 💍 FINAL PAGE -->
+<div id="final" class="page note-page">
+    <p id="text3"></p>
+    <button id="loveBtn" class="hidden" onclick="showLoveExplosion()">Click Here 💘</button>
+</div>
+
+<!-- 💥 LOVE EXPLOSION PAGE -->
+<div id="lovePage" class="page love-page">
+    <h1 class="love-text">❤️ I LOVE YOU ❤️</h1>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
